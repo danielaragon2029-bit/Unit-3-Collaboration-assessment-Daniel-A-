@@ -15,4 +15,21 @@ Our mission is to :
 -Chinese Proverb
 ---
 
-# Feature Trees
+## Feature Trees
+
+**Oak Tree**
+
+**Scientific Name**: Quercus robur
+
+Known for its strength and longevity, the oak is a symbol of endurance.
+
+![Oak Tree](https://treenewal.com/wp-content/uploads/2020/11/oak-tree-care.png)
+---
+
+**Pine Tree**
+
+**Scientific Name**: Pinus
+
+Evergreen and aromatic, **pine trees** thrive in colder regions.
+
+![Pine tree](https://images.stockcake.com/public/1/4/1/14108624-4055-46d2-b736-3de12b21dec4_large/dense-pine-forest-stockcake.jpg)
