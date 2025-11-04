@@ -33,3 +33,12 @@ Known for its strength and longevity, the oak is a symbol of endurance.
 Evergreen and aromatic, **pine trees** thrive in colder regions.
 
 ![Pine tree](https://images.stockcake.com/public/1/4/1/14108624-4055-46d2-b736-3de12b21dec4_large/dense-pine-forest-stockcake.jpg)
+---
+
+# Tree Identificantion Tool
+
+You can use this simple **javascript** function to identify a tree by its characteristics:
+
+function identify_tree(leaf_shape, region) { if (leaf_shape == "needle" && region == "cold")}{return "pine Tree"} else if (leaf_shape == "broad" && region == "temperate"){return "Oak Tree"} else { return "Unknown Tree"}
+
+**Console**. log(identify_tree("needle, "cold)) 
